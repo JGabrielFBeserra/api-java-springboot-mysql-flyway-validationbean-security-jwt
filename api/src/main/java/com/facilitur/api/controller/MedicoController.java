@@ -1,6 +1,6 @@
 package com.hospital.api.controller;
 
-import com.facilitur.api.DTO.medico.*;
+import com.hospital.api.DTO.medico.*;
 import com.hospital.api.DTO.medico.*;
 import com.hospital.api.service.MedicoService;
 import jakarta.validation.Valid;

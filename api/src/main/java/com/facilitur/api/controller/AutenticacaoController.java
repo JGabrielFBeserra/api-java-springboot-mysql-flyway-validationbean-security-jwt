@@ -2,6 +2,8 @@ package com.hospital.api.controller;
 
 
 import com.hospital.api.DTO.usuario.UsuarioLoginDTO;
+import com.hospital.api.entities.Usuario;
+import com.hospital.api.infra.security.TokenService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -19,6 +21,9 @@ public class AutenticacaoController {
     @Autowired
     private AuthenticationManager manager;
 
+    @Autowired
+    private TokenService jwt;
+
     @PostMapping
     public ResponseEntity efetuarLogin(@RequestBody @Valid UsuarioLoginDTO dados){
 
@@ -27,7 +32,7 @@ public class AutenticacaoController {
 
         var autenticacao = manager.authenticate(token);
 
-        return ResponseEntity.ok().build();
+        return ResponseEntity.ok(jwt.gerarToken((Usuario) autenticacao.getPrincipal()));
 
     }
 }
