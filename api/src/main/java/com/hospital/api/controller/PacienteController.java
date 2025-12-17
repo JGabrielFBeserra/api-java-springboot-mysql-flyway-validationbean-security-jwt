@@ -1,7 +1,6 @@
 package com.hospital.api.controller;
 
 import com.hospital.api.DTO.paciente.*;
-import com.hospital.api.DTO.paciente.*;
 import com.hospital.api.service.PacienteService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

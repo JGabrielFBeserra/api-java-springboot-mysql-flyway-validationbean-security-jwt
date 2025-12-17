@@ -1,7 +1,6 @@
 package com.hospital.api.service;
 
 import com.hospital.api.DTO.medico.*;
-import com.hospital.api.DTO.medico.*;
 import com.hospital.api.entities.Medico;
 import com.hospital.api.repository.MedicoRepository;
 import jakarta.transaction.Transactional;

@@ -8,11 +8,11 @@
         <version>3.5.7</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.facilitur</groupId>
+    <groupId>com.hospital</groupId>
     <artifactId>api</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>facilitur</name>
-    <description>projeto facilitur</description>
+    <name>hospital</name>
+    <description>projeto hospital</description>
     <url/>
     <licenses>
         <license/>
